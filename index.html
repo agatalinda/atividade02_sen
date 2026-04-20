@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu site</title>
+
+<style type="text/css">
+    body{
+        font-family: sans-serif;
+    }
+
+    h1{color:rgb(163, 43, 211);
+        p {
+  font-size: 16px;
+  line-height: 1.5; /* altura da linha 1,5 vezes o tamanho da fonte */
+}
+    }
+    a{color:rgb(84, 25, 231);
+        font-size: 18px;
+        text-decoration: none;
+    }
+    a:hover{
+        color:rgb(14, 205, 161);
+        font-size: 18px;
+        text-decoration: underline;
+        
+    }
+    *{ font-size: 16px;}
+    .caixa{
+        /* 20% , 2em*/
+        /*largura da caixa*/
+        width: 200px;
+        /*altura da caixa*/
+        height: 330px;
+        border: 1px solid rgb(21, 155, 196);
+        /*margem da caixa que separa das outras*/
+        margin: 10px;
+        /*alinhamento da caixa*/
+       padding: 10px;
+       /*float é a propriedade que define o alinhamento da caixa, nesse caso, a caixa vai ficar alinhada a esquerda e as outras caixas vão ficar do lado dela*/
+         float: left;
+    }
+    #principal{
+        /*largura da caixa*/
+        width: 100%;
+        /*altura da caixa*/
+        height: 500px;
+        background-color: rgb(14, 205, 161);
+}
+#paragrafo-futebol{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    margin-left: 50px;
+    margin-right: 20px;
+    color: rgb(17, 127, 212);
+}
+
+    #bg1{
+        /*se quiser remover o bg1 e só deixar o bg2, basta apagar o bg1 e o bg2 vai ocupar o lugar do bg1*/
+        /* largura da caixa*/
+        width: 100%;
+        /* altura da caixa*/
+        height: 50px;
+        background-color: rgb(14, 205, 161);
+    }
+    #bg2{
+        /* largura da caixa*/
+        width: 100%;
+        /* altura da caixa da imagem*/
+        height: 800px;
+       background-image: url("imagens/ana.jpg");
+       background-size: 100%;
+       background-attachment: fixed;
+    }
+    h2{
+        text-align: center;
+
+    }
+    p{
+        color: rgb(35, 33, 35);
+       text-align: justify;
+    }
+    #basquete-bol{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    color: rgb(212, 11, 212);
+    }
+    #bg3{
+        /* largura da caixa*/
+        width: 100%;
+        /* altura da caixa da imagem*/
+        height: 1000px;
+       background-image: url("imagens/modulo.jpg");
+       background-size: 100%;
+       background-repeat: repeat-x;
+       background-position: top;
+    
+    }
+    #centraliza{
+        /* largura da caixa*/
+        width: 1000px;
+       background: #ccc;
+        /* centraliza a caixa*/
+        margin: 0 auto;
+    }
+    
+
+</style>
+</head>
+<body>
+    <h1>Meu Site de exemplo</h1>
+    
+    <p>Bem-vindo ao meu site! Aqui você encontrará informações meus projetos.</p>
+    <a href="https:saibamais.com">Saiba mais</a>
+       <div id="bg1"></div>
+        <div id="bg2">
+            <h2>Basquetebol</h2>
+            <p id="basquete-bol">O basquetebol ou basquete é um esporte coletivo jogado por duas equipes, que têm o objetivo 
+                de fazer pontos ao acertar a bola na cesta do adversário, o alvo fixo na quadra. A prática é caracterizada 
+                or ser dinâmica que envolve diferentes capacidades físicas, como a agilidade e a coordenação motora.</p>
+        <p id="basquete-bol">O esporte é um dos mais populares do mundo, praticado atualmente por mais de 300 milhões de pessoas, nos mais de 
+            170 países filiados à Federação Internacional de Basquetebol (Fiba).</p>
+            <p id="basquete-bol">O surgimento do basquete ocorreu no ano de 1891, nos Estados Unidos. O idealizador do 
+                esporte foi o canadense James Naismith, um professor de Educação Física que, 
+                na época, lecionava na Associação Cristã de Moços de Springfield, em Massachusetts.</p>
+                <p id="basquete-bol">O educador foi convidado para ajudar no desenvolvimento de um jogo que pudesse ser praticado durante o inverno,
+                      em local fechado, já que o frio intenso impedia os jovens de jogarem ao ar livre. A intenção era que a nova atividade fosse facilmente adaptável,
+                     composta por exercícios completos e que não estimulasse a violência tal como acontecia com o futebol americano.</p>
+        </div>
+        <div id="bg3"></div>
+    <main id="centraliza">
+		<div class="caixa">
+			<h3>Natação</h3>
+			<img src="imagens/natacao.jpg" width="200" alt="Imagem de natação">
+			<p>Natação é uma atividade física completa que trabalha diversos músculos do corpo, melhora a respiração e pode trazer inúmeros benefícios para a saúde.</p>
+		</div>
+		<div class="caixa">
+			<h3 id="paragrafo-futebol">Futebol</h3> 
+			<img src="imagens/futebol.jpg" width="200" alt="Imagem de futebol">
+			<p>O futebol é um esporte que exige trabalho em equipe, habilidade, estratégia e muita determinação para alcançar a vitória</p>
+		</div>
+		<div class="caixa">
+			<h3>Volei</h3>
+			<img src="imagens/volei.jpg" width="200" alt="Multiple volleyball players silhouetted against a golden sunset sky, mid-game on a beach with a net visible. Players are positioned defensively and offensively, with one player jumping to spike the ball. The atmosphere is dramatic and energetic, conveying the dynamic nature of competitive volleyball.">
+			<p>Vôlei é um esporte emocionante que combina técnica, agilidade e trabalho em equipe para alcançar a vitória.</p>
+		</div>
+		<div class="caixa">
+			<h3>Corrida</h3>
+			<img src="imagens/corrida.jpg" width="200" alt="Man in yellow shirt running on waterfront promenade at sunrise with harbor bridge in background. Runner demonstrates athletic form against bright morning sky with calm water and city buildings visible. Scene conveys energy, determination, and the invigorating feeling of outdoor endurance exercise.">
+			<p>Corrida é uma atividade física simples, mas poderosa, que traz inúmeros benefícios para o corpo e para a 
+                mente, além de desafiar nossos limites e superar obstáculos.</p>
+		</div>
+      
+	</main>
+    
+</body>
+</html>
